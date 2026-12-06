@@ -22,6 +22,13 @@ Deployment is fully automated via GitHub Actions (`.github/workflows/hugo.yml`).
 
 To publish a post: set `draft = false`, merge to `main`.
 
+- CI pins Hugo `0.147.7` extended (`HUGO_VERSION` in the workflow); keep local Hugo on the same version.
+- CI builds with `--buildFuture`: a future-dated post goes live immediately. `draft = true` is the only way to hold one back.
+- `gh-pages` is a stale branch from an older deploy setup — never push to it.
+- Work on `task/*` branches and merge to `main` via PR (the repo's convention).
+- Before pushing, run `bash .claude/skills/publish/check.sh` — it builds like CI and fails if any URL currently live would disappear. Use the `publish` skill for the full commit → deploy → verify flow.
+- `.claude/settings.json` denies edits to `themes/` and `public/` and force pushes; pushing to `main` and merging ask first.
+
 ## Architecture
 
 - **`content/posts/*.md`** — blog posts; use TOML front matter (`+++` delimiters)

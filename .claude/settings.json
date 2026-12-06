@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(hugo)",
+      "Bash(hugo version)",
+      "Bash(hugo new posts/*)",
+      "Bash(hugo server*)",
+      "Bash(hugo --gc --minify --buildFuture*)",
+      "Bash(bash .claude/skills/publish/check.sh*)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(git branch*)",
+      "Bash(git fetch*)",
+      "Bash(git pull --ff-only*)",
+      "Bash(git switch*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(git push -u origin task/*)",
+      "Bash(git push origin task/*)",
+      "Bash(git submodule update --init --recursive)",
+      "Bash(curl -s https://hazriqpedia.github.io/*)",
+      "Bash(curl -sI https://hazriqpedia.github.io/*)",
+      "Bash(curl -s https://api.github.com/repos/hazriqpedia/hazriqpedia.github.io/actions/*)"
+    ],
+    "ask": [
+      "Bash(git push origin main*)",
+      "Bash(git push*main*)",
+      "Bash(git merge*)",
+      "Bash(git rm*)",
+      "Bash(rm *)"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push*gh-pages*)",
+      "Edit(themes/**)",
+      "Write(themes/**)",
+      "Edit(public/**)",
+      "Write(public/**)"
+    ]
+  }
+}
