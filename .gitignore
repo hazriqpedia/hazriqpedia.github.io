@@ -1,1 +1,10 @@
+# Hugo build output and caches
 public/
+resources/_gen/
+.hugo_build.lock
+
+# OS / editor
+.DS_Store
+
+# Claude Code personal settings (shared ones live in .claude/settings.json)
+.claude/settings.local.json
