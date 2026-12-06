@@ -1,5 +1,5 @@
 baseURL = 'https://hazriqpedia.github.io/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = "Hazriq's Dev Chaos"
 theme = "PaperMod"
 
