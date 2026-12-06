@@ -35,7 +35,7 @@ Set `draft = false` in the post front matter, push the branch, and merge it to `
 task/* branch ──PR──▶ main ──▶ GitHub Actions (.github/workflows/hugo.yml) ──▶ GitHub Pages
 ```
 
-- Every push to `main` builds the site with Hugo **0.147.7 extended** and deploys it — usually live within a minute.
+- Every push to `main` builds the site with Hugo **0.171.1 extended** and deploys it — usually live within a minute.
 - Check progress in the repo's **Actions** tab.
 - The build uses `--buildFuture`, so a post with a future `date` is published straight away. Use `draft = true` to hold a post back.
 - The `gh-pages` branch is from an older setup and is no longer used.
